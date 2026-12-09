@@ -9,19 +9,30 @@
   <link rel="icon" type="image/png" href="logo_gama.png">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="contacto.css">
+  <link rel="canonical" href="https://www.esenciasgama.com.mx/contacto">
+  <!-- URL limpia: quita .html / index.html de la barra (conserva ?query y #ancla) -->
+  <script>
+    (function () {
+      var p = location.pathname;
+      var limpio = p.replace(/\.html$/, "").replace(/\/index$/, "/");
+      if (limpio !== p && window.history && history.replaceState) {
+        history.replaceState(history.state, "", limpio + location.search + location.hash);
+      }
+    })();
+  </script>
 </head>
 <body>
   <!-- Header -->
   <header class="site-header">
     <div class="container header__inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <img src="logo_gama.png" class="brand__logo" alt="Gama">
         <span class="brand__name">Esencias Gama</span>
       </a>
       <nav class="nav">
-        <a class="pill" href="index.html">Nosotros</a>
-        <a class="pill" href="productos.html">Catálogo</a>
-        <a class="pill pill--current" href="contacto.html">Contacto</a>
+        <a class="pill" href="/">Nosotros</a>
+        <a class="pill" href="/productos">Catálogo</a>
+        <a class="pill pill--current" href="/contacto">Contacto</a>
       </nav>
     </div>
   </header>

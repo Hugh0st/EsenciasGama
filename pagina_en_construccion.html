@@ -6,6 +6,17 @@
     <title>Página en Construcción</title>
     <link rel="stylesheet" href="pagina_en_construccion.css">
     <link rel="icon" type="image/png" href="logo_gama.png">
+    <link rel="canonical" href="https://www.esenciasgama.com.mx/pagina_en_construccion">
+    <!-- URL limpia: quita .html / index.html de la barra (conserva ?query y #ancla) -->
+    <script>
+      (function () {
+        var p = location.pathname;
+        var limpio = p.replace(/\.html$/, "").replace(/\/index$/, "/");
+        if (limpio !== p && window.history && history.replaceState) {
+          history.replaceState(history.state, "", limpio + location.search + location.hash);
+        }
+      })();
+    </script>
 </head>
 <body>
 
